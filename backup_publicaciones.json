@@ -1,0 +1,524 @@
+[
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "admin",
+        "model": "logentry"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "auth",
+        "model": "permission"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "auth",
+        "model": "group"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "auth",
+        "model": "user"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "contenttypes",
+        "model": "contenttype"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "sessions",
+        "model": "session"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "publicaciones",
+        "model": "usuario"
+    }
+},
+{
+    "model": "contenttypes.contenttype",
+    "fields": {
+        "app_label": "publicaciones",
+        "model": "publicacion"
+    }
+},
+{
+    "model": "sessions.session",
+    "pk": "wnofcxdix9fmw7w044f9pt52kl2q92vn",
+    "fields": {
+        "session_data": ".eJxVjMsOwiAQRf-FtSE8htK6dO83kGEGpGogKe3K-O_apAvd3nPOfYmA21rC1tMSZhZnocXpd4tIj1R3wHestyap1XWZo9wVedAur43T83K4fwcFe_nWBrzJbJMzTKCHAXQEmBJPNBrlQYEhPaqcmSKCtSY767wGsJiiJofi_QHIlTdb:1vWByK:mNmVe38bXNc8gJEMj2OETkQ8y5yoxEjpQPRlPnqRNZM",
+        "expire_date": "2026-01-01T11:15:04.686Z"
+    }
+},
+{
+    "model": "publicaciones.usuario",
+    "pk": 1,
+    "fields": {
+        "nombre": "robe",
+        "email": "robe@gmail.com"
+    }
+},
+{
+    "model": "publicaciones.publicacion",
+    "pk": 1,
+    "fields": {
+        "titulo": "Prueba Python",
+        "contenido": "Roberto Martín Rivera",
+        "fecha_publicacion": "2025-12-18T11:17:34.930Z",
+        "usuario": 1
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add log entry",
+        "content_type": [
+            "admin",
+            "logentry"
+        ],
+        "codename": "add_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change log entry",
+        "content_type": [
+            "admin",
+            "logentry"
+        ],
+        "codename": "change_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete log entry",
+        "content_type": [
+            "admin",
+            "logentry"
+        ],
+        "codename": "delete_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view log entry",
+        "content_type": [
+            "admin",
+            "logentry"
+        ],
+        "codename": "view_logentry"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add permission",
+        "content_type": [
+            "auth",
+            "permission"
+        ],
+        "codename": "add_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change permission",
+        "content_type": [
+            "auth",
+            "permission"
+        ],
+        "codename": "change_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete permission",
+        "content_type": [
+            "auth",
+            "permission"
+        ],
+        "codename": "delete_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view permission",
+        "content_type": [
+            "auth",
+            "permission"
+        ],
+        "codename": "view_permission"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add group",
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "codename": "add_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change group",
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "codename": "change_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete group",
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "codename": "delete_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view group",
+        "content_type": [
+            "auth",
+            "group"
+        ],
+        "codename": "view_group"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add user",
+        "content_type": [
+            "auth",
+            "user"
+        ],
+        "codename": "add_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change user",
+        "content_type": [
+            "auth",
+            "user"
+        ],
+        "codename": "change_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete user",
+        "content_type": [
+            "auth",
+            "user"
+        ],
+        "codename": "delete_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view user",
+        "content_type": [
+            "auth",
+            "user"
+        ],
+        "codename": "view_user"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add content type",
+        "content_type": [
+            "contenttypes",
+            "contenttype"
+        ],
+        "codename": "add_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change content type",
+        "content_type": [
+            "contenttypes",
+            "contenttype"
+        ],
+        "codename": "change_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete content type",
+        "content_type": [
+            "contenttypes",
+            "contenttype"
+        ],
+        "codename": "delete_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view content type",
+        "content_type": [
+            "contenttypes",
+            "contenttype"
+        ],
+        "codename": "view_contenttype"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add session",
+        "content_type": [
+            "sessions",
+            "session"
+        ],
+        "codename": "add_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change session",
+        "content_type": [
+            "sessions",
+            "session"
+        ],
+        "codename": "change_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete session",
+        "content_type": [
+            "sessions",
+            "session"
+        ],
+        "codename": "delete_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view session",
+        "content_type": [
+            "sessions",
+            "session"
+        ],
+        "codename": "view_session"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add usuario",
+        "content_type": [
+            "publicaciones",
+            "usuario"
+        ],
+        "codename": "add_usuario"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change usuario",
+        "content_type": [
+            "publicaciones",
+            "usuario"
+        ],
+        "codename": "change_usuario"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete usuario",
+        "content_type": [
+            "publicaciones",
+            "usuario"
+        ],
+        "codename": "delete_usuario"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view usuario",
+        "content_type": [
+            "publicaciones",
+            "usuario"
+        ],
+        "codename": "view_usuario"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can add publicacion",
+        "content_type": [
+            "publicaciones",
+            "publicacion"
+        ],
+        "codename": "add_publicacion"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can change publicacion",
+        "content_type": [
+            "publicaciones",
+            "publicacion"
+        ],
+        "codename": "change_publicacion"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can delete publicacion",
+        "content_type": [
+            "publicaciones",
+            "publicacion"
+        ],
+        "codename": "delete_publicacion"
+    }
+},
+{
+    "model": "auth.permission",
+    "fields": {
+        "name": "Can view publicacion",
+        "content_type": [
+            "publicaciones",
+            "publicacion"
+        ],
+        "codename": "view_publicacion"
+    }
+},
+{
+    "model": "auth.user",
+    "fields": {
+        "password": "pbkdf2_sha256$600000$70KLKLM3CIyFSVVKzP9Nxx$DaxeZQVzxJM8GAo9U418kAv0Rm7hBN3NnBcIi/N2Qfs=",
+        "last_login": "2025-12-18T11:15:04.683Z",
+        "is_superuser": true,
+        "username": "debian",
+        "first_name": "",
+        "last_name": "",
+        "email": "",
+        "is_staff": true,
+        "is_active": true,
+        "date_joined": "2025-12-18T11:09:01.581Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "auth.user",
+    "fields": {
+        "password": "pbkdf2_sha256$600000$Fzx82X59V80aw1iByFTNql$sfBHWEn91wTETTGwDtgBRsagrIBcrObVvSfVmvRGSI0=",
+        "last_login": null,
+        "is_superuser": false,
+        "username": "robe",
+        "first_name": "",
+        "last_name": "",
+        "email": "",
+        "is_staff": false,
+        "is_active": true,
+        "date_joined": "2025-12-18T11:16:15.736Z",
+        "groups": [],
+        "user_permissions": []
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 1,
+    "fields": {
+        "action_time": "2025-12-18T11:16:16.136Z",
+        "user": [
+            "debian"
+        ],
+        "content_type": [
+            "auth",
+            "user"
+        ],
+        "object_id": "2",
+        "object_repr": "robe",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 2,
+    "fields": {
+        "action_time": "2025-12-18T11:17:20.508Z",
+        "user": [
+            "debian"
+        ],
+        "content_type": [
+            "publicaciones",
+            "usuario"
+        ],
+        "object_id": "1",
+        "object_repr": "robe",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+},
+{
+    "model": "admin.logentry",
+    "pk": 3,
+    "fields": {
+        "action_time": "2025-12-18T11:17:34.931Z",
+        "user": [
+            "debian"
+        ],
+        "content_type": [
+            "publicaciones",
+            "publicacion"
+        ],
+        "object_id": "1",
+        "object_repr": "Prueba Python",
+        "action_flag": 1,
+        "change_message": "[{\"added\": {}}]"
+    }
+}
+]

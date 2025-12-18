@@ -13,6 +13,7 @@ class Publicacion(models.Model):
     contenido = models.TextField()
     fecha_publicacion = models.DateTimeField(auto_now_add=True)
     usuario = models.ForeignKey(Usuario, on_delete=models.CASCADE)  # Relación 1:N
+    password = models.CharField(max_length=128, blank=True)
 
     def __str__(self):
         return self.titulo
